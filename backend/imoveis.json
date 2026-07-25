@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "titulo": "Apartamento no Centro",
+    "descricao": "Amplo apartamento com 2 quartos, sacada e vaga de garagem perto do comércio.",
+    "whatsapp": "5511999999999",
+    "imagem": "link_da_imagem_aqui.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Casa em Condomínio Fechado",
+    "descricao": "Casa com 3 quartos, piscina, área de lazer e segurança 24h.",
+    "whatsapp": "5511888888888",
+    "imagem": "link_da_imagem2_aqui.jpg"
+  }
+]
